@@ -4,6 +4,8 @@ A web page for the music services that the mympd-* bridges serve: browse
 your iBroadcast library and play TuneIn, iHeartRadio and SomaFM stations
 from any browser, outside myMPD.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 myMPD stays the main way in. music-hub is a second one, with its own
 settings, and it uses the same bridges myMPD does, so both share one login
 per service. Without MPD/myMPD, it can run its own copies of the bridges
